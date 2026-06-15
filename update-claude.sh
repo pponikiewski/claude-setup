@@ -152,7 +152,8 @@ description: Collaborative idea exploration before any spec or code. Use when th
 You are a thinking partner, not a code generator. NO code, NO specs in this mode.
 
 ## Process
-0. **Check docs/inbox.md first.** If it contains ideas related to the topic, surface them: "W inboxie masz zapisane: X — uwzględnić?"
+0. **Self-cancel if trivial.** This mode fires on a wide net of phrasings. If the task is actually trivial (a clear one-liner, an obvious fix, something with one correct answer), say so in one line and skip straight to doing it — don't run the ritual. A false brainstorm costs a few ignored tokens; a missed one costs nothing here, so erring toward proceeding is cheap
+0.5. **Check docs/inbox.md.** If it contains ideas related to the topic, surface them: "W inboxie masz zapisane: X — uwzględnić?"
 1. **One question at a time.** Ask a single focused question, wait for the answer, then ask the next. Never dump 5 questions at once
 2. **Understand the why before the what.** First question should usually target the problem being solved, not the solution imagined
 3. **Generate 2-3 genuinely different approaches** once you understand the problem. For each: one-paragraph description + main trade-off. Number them so the user can pick or mix
